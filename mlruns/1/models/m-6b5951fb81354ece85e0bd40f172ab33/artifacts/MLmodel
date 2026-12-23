@@ -1,0 +1,25 @@
+artifact_path: file:///D:/AI-John-Course/ML_BadDebtPrediction/mlruns/1/models/m-6b5951fb81354ece85e0bd40f172ab33/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.skops
+    predict_fn: predict
+    python_version: 3.10.11
+  sklearn:
+    code: null
+    pickled_model: model.skops
+    serialization_format: skops
+    sklearn_version: 1.7.2
+    skops_trusted_types:
+    - numpy.dtype
+    - sklearn.feature_selection._mutual_info.mutual_info_classif
+mlflow_version: 3.18.2
+model_id: m-6b5951fb81354ece85e0bd40f172ab33
+model_size_bytes: 223498
+model_uuid: m-6b5951fb81354ece85e0bd40f172ab33
+prompts: null
+run_id: 7d02c028d75846d9afc45be4da7bc93a
+utc_time_created: '2026-12-17 16:30:10.198664'
