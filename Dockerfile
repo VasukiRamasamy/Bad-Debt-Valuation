@@ -11,6 +11,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
 # Copy and install Python dependencies first (caches Docker layers)
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
+RUN python -m pip install --no-cache-dir openpyxl
 
 # Copy application code, Excel data, and MLflow model folder
 COPY . .
